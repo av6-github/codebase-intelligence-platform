@@ -1,0 +1,20 @@
+# --- env files (never commit real secrets) ---
+.env
+.env.local
+ingestion/.env
+web/.env.local
+
+# --- Node / Next.js ---
+web/node_modules/
+web/.next/
+web/out/
+
+# --- Python ---
+ingestion/venv/
+ingestion/__pycache__/
+ingestion/**/__pycache__/
+ingestion/*.egg-info/
+
+# --- misc ---
+.DS_Store
+*.log
