@@ -74,13 +74,17 @@ SUPABASE_URL
 SUPABASE_SERVICE_ROLE_KEY
 SUPABASE_ANON_KEY
 DATABASE_URL
-OPENAI_API_KEY
-OPENAI_EMBEDDING_MODEL       (default: text-embedding-3-small)
-OPENAI_CHAT_MODEL            (default: gpt-4.1)
+LOCAL_EMBEDDING_MODEL        (default: sentence-transformers/all-MiniLM-L6-v2)
+EMBEDDING_DIM                (default: 1536, pad local model vectors to this dimension)
+GROQ_API_KEY
+GROQ_CHAT_MODEL              (default: llama-3.1-8b-instant)
 GITHUB_TOKEN
 NEXT_PUBLIC_API_BASE_URL     (default: /api)
 TARGET_REPO_OWNER
 TARGET_REPO_NAME
+TARGET_REPO_CLONE_URL
+TARGET_REPO_DEFAULT_BRANCH   (default: main)
+INGESTION_WORKDIR            (default: .ingestion-workdir)
 ```
 
 ## Task ID prefixes

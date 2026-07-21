@@ -1,0 +1,4 @@
+A3 complete:
+  manifests_found: 7
+  technology_nodes: 67
+  depends_on_edges: 67
