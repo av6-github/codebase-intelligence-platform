@@ -14,6 +14,7 @@ ingestion/venv/
 ingestion/__pycache__/
 ingestion/**/__pycache__/
 ingestion/*.egg-info/
+.ingestion-workdir/
 
 # --- misc ---
 .DS_Store
